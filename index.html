@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keeper | Omer Abdul Rehman</title>
+<meta name="description" content="A back-office app for a distribution business. It follows an invoice from the person who booked it, to the person who delivers it, to the money that comes back.">
+<link rel="canonical" href="https://consultomer.github.io/keeper/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Keeper">
+<meta property="og:description" content="A back-office app for a distribution business. It follows an invoice from the person who booked it, to the person who delivers it, to the money that comes back.">
+<meta property="og:url" content="https://consultomer.github.io/keeper/">
+<link rel="icon" type="image/svg+xml" href="https://consultomer.github.io/assets/icons/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="https://consultomer.github.io/" aria-label="Omer Abdul Rehman, home">OAR</a>
+  <nav aria-label="Site"><a href="https://consultomer.github.io/#projects">All projects</a><a href="https://github.com/consultomer/keeper">GitHub</a></nav>
+</div></header>
+<main>
+<div class="hero"><div class="wrap">
+  <h1>Keeper</h1>
+  <p class="lede">A back-office app for a distribution business. It follows an invoice from the person who booked it, to the person who delivers it, to the money that comes back.</p>
+  <p class="stack">Python, Flask, MySQL, Bootstrap, Docker</p>
+  <div class="actions">
+    <a class="btn primary" href="https://github.com/consultomer/keeper">View source</a>
+    <a class="btn" href="https://github.com/consultomer/keeper/blob/master/README.md">Read the docs</a>
+  </div>
+
+</div></div>
+<section><div class="wrap">
+<h2>The life of an invoice</h2>
+<ol class="flow">
+  <li><h3>Booked</h3><p>An invoice is created for a customer and linked to the employee who took the order.</p></li>
+  <li><h3>Dispatched</h3><p>Invoices are grouped into a dispatch and assigned to a delivery person.</p></li>
+  <li><h3>Delivered or returned</h3><p>Each invoice is marked processing, delivered, un-delivered or returned.</p></li>
+  <li><h3>Settled</h3><p>Payments are recorded as full, partial or none. Corrections are stored as revisions with a reason, and the remaining balance takes them into account.</p></li>
+</ol>
+</div></section>
+<section><div class="wrap">
+<h2>What it keeps track of</h2>
+<ul class="list">
+  <li><h3>Customers</h3><p>Contact details, area, route, tax status and a standing from platinum to blacklisted. Lists can be imported from CSV or Excel.</p></li>
+  <li><h3>Employees</h3><p>Bookers and delivery staff, with the company they work for.</p></li>
+  <li><h3>Dispatches</h3><p>Totals, amounts paid, revisions and what is still owed for each delivery run.</p></li>
+  <li><h3>Users</h3><p>Staff sign in to use the app, and passwords are stored as bcrypt hashes.</p></li>
+</ul>
+</div></section>
+<section><div class="wrap">
+<h2>Run it</h2>
+<p>You need a MySQL database. Put its connection details and a secret key in <code>.flaskenv</code>, and load the tables from <code>mysql.sql</code>.</p>
+<pre tabindex="0"><code>git clone https://github.com/consultomer/keeper.git
+cd keeper
+python3 -m venv venv &amp;&amp; source venv/bin/activate
+pip install -r requirements.txt
+flask run</code></pre>
+<p>Change the default admin password before anyone else can reach the app.</p>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Built by <a href="https://consultomer.github.io/">Omer Abdul Rehman</a></span><span><a href="https://github.com/consultomer/keeper/issues">Report an issue</a></span></div></footer>
+</body>
+</html>
